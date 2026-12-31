@@ -1,0 +1,4 @@
+[ 2026-12-31 17:38:40,022 ] 21 root - INFO - entered the data ingestion method or component
+[ 2026-12-31 17:38:40,024 ] 24 root - INFO - read teh dataset as dataframe
+[ 2026-12-31 17:38:40,027 ] 27 root - INFO - train_test_split has been initiated
+[ 2026-12-31 17:38:40,030 ] 31 root - INFO - data ingestion has been completed
